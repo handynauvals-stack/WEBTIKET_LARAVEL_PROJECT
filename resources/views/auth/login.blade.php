@@ -30,7 +30,6 @@
 <div class="page">
     <div class="left-panel">
 
-        {{-- FORM LOGIN --}}
         <div class="card" id="form-login" style="display: {{ session('active_form', 'login') === 'login' ? 'block' : 'none' }}">
             <h2>LOGIN</h2>
             <form action="{{ route('login.post') }}" method="POST">
@@ -49,7 +48,6 @@
             </div>
         </div>
 
-        {{-- FORM REGISTER --}}
         <div class="card" id="form-register" style="display: {{ session('active_form') === 'register' ? 'block' : 'none' }}">
             <h2>REGISTER</h2>
             <form action="{{ route('register') }}" method="POST">
